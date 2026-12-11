@@ -11,6 +11,7 @@ _EN=Variables
 ++D=BOOL	N=Send_Write_Request	G=VAR
 ++D=UINT	N=Transaction_ID	G=VAR
 ++D=BOOL	N=FnD0_Error	G=VAR
+++D=_sDT	N=SystemDateTime	G=VAR
 ++D=WORD	N=FnD0_ErrorID	G=VAR
 ++D=MTCP_Client_FnD0	N=FB_Client_FnD0	G=VAR
 ++D=BOOL	N=Send_Read_Request	G=VAR
@@ -29,11 +30,15 @@ _EN=Variables
 ++D=UDINT	N=RespErrCounter	G=VAR
 ++D=BOOL	N=test	G=VAR
 ++D=BOOL	N=DataReceived	G=VAR
-++D=UINT	N=InvErrorCode	G=VAR
-++D=USINT	N=InvOperation	G=VAR
-++D=UINT	N=InvRunningSpeed	G=VAR
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
 ++D=UINT	N=ConsigneManu_rpm	G=VAR_EXTERNAL
 ++D=UINT	N=ConsigneAuto_rpm	G=VAR_EXTERNAL
 ++D=BOOL	N=Pompe_ON	G=VAR_EXTERNAL
 ++D=BOOL	N=Pompe_MANU	G=VAR_EXTERNAL
+++D=UINT	N=InvErrorCode	G=VAR_EXTERNAL
+++D=USINT	N=InvOperation	G=VAR_EXTERNAL
+++D=UINT	N=InvRunningSpeed	G=VAR_EXTERNAL
+++D=BOOL	N=Pompe_ON_ByScheduler	G=VAR_EXTERNAL
+++D=DATE_AND_TIME	N=_CurrentTime	Const=1	G=VAR_EXTERNAL
+++D=USINT	N=Scheduler_StartTime	G=VAR_EXTERNAL
+++D=USINT	N=Scheduler_StopTime	G=VAR_EXTERNAL

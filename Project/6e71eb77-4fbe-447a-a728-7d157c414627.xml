@@ -41,3 +41,9 @@ _EN=Variables
 ++D=UINT	N=ConsigneAuto_rpm	IV=2000	G=VAR_GLOBAL
 ++D=BOOL	N=Pompe_ON	G=VAR_GLOBAL
 ++D=BOOL	N=Pompe_MANU	R=1	G=VAR_GLOBAL
+++D=UINT	N=InvErrorCode	G=VAR_GLOBAL
+++D=USINT	N=InvOperation	G=VAR_GLOBAL
+++D=UINT	N=InvRunningSpeed	G=VAR_GLOBAL
+++D=BOOL	N=Pompe_ON_ByScheduler	G=VAR_GLOBAL
+++D=USINT	N=Scheduler_StartTime	R=1	G=VAR_GLOBAL
+++D=USINT	N=Scheduler_StopTime	R=1	G=VAR_GLOBAL
