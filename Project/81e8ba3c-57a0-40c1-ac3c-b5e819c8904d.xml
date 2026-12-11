@@ -3,21 +3,40 @@
   <DataTraceSetModel>
     <DataTraceSetItemModel>
       <ModelType>Symbol</ModelType>
-      <Name>Variateur.FB_Client_FnC3.TCP_Step</Name>
+      <Name>Variateur.FB_Client_FnD0.Cmd_Ok</Name>
       <Id>57e1ec5b-1798-47f8-ae8f-20a1891e9626</Id>
-      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/FB_Client_FnC3/TCP_Step%3AINT</SymbolId>
-      <NaturalDataType>INT</NaturalDataType>
+      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/FB_Client_FnD0/Cmd_Ok%3ABOOL</SymbolId>
+      <NaturalDataType>BOOL</NaturalDataType>
       <Comment></Comment>
       <ColourA>255</ColourA>
       <ColourR>255</ColourR>
       <ColourG>255</ColourG>
       <ColourB>0</ColourB>
       <Historical>false</Historical>
-      <DataType>System.Int16</DataType>
+      <DataType>System.Boolean</DataType>
       <Id>57e1ec5b-1798-47f8-ae8f-20a1891e9626</Id>
       <Visible>true</Visible>
       <Offset>0</Offset>
-      <ValueOffset></ValueOffset>
+      <ValueOffset>0</ValueOffset>
+      <WriteConfirmed>true</WriteConfirmed>
+    </DataTraceSetItemModel>
+    <DataTraceSetItemModel>
+      <ModelType>Symbol</ModelType>
+      <Name>Variateur.FB_Client_FnD0.Send_Request</Name>
+      <Id>16b9f85f-2dee-49eb-a299-49402d7455dd</Id>
+      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/FB_Client_FnD0/Send_Request%3ABOOL</SymbolId>
+      <NaturalDataType>BOOL</NaturalDataType>
+      <Comment></Comment>
+      <ColourA>255</ColourA>
+      <ColourR>0</ColourR>
+      <ColourG>255</ColourG>
+      <ColourB>255</ColourB>
+      <Historical>false</Historical>
+      <DataType>System.Boolean</DataType>
+      <Id>16b9f85f-2dee-49eb-a299-49402d7455dd</Id>
+      <Visible>true</Visible>
+      <Offset>0</Offset>
+      <ValueOffset>-2</ValueOffset>
       <WriteConfirmed>true</WriteConfirmed>
     </DataTraceSetItemModel>
   </DataTraceSetModel>
