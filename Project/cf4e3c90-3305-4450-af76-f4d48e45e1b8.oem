@@ -31,7 +31,7 @@
         <AccessInfos />
         <ChildEntities />
       </Entity>
-      <Entity type="Device" subtype="NJ501" id="4fa87172-caf5-4786-9608-23f144d93b15" name="CPU" version="0" dateCreated="09/18/2025 19:49:42" dateLastModified="11/03/2025 17:28:05" trackingId="c675391b-5dac-4a68-81e1-e34336d84cdf" hash="d2b2175bcb64633e942c23e83a8c74c2" DHS="592ca66053e001bf53585c99a3f40311" TH="58496931815f2eb4508af3941760319a">
+      <Entity type="Device" subtype="NJ501" id="4fa87172-caf5-4786-9608-23f144d93b15" name="CPU" version="0" dateCreated="09/18/2025 19:49:42" dateLastModified="11/03/2025 17:28:05" trackingId="c675391b-5dac-4a68-81e1-e34336d84cdf" hash="d2b2175bcb64633e942c23e83a8c74c2" DHS="68ad76552851e2726cad4801344c3377" TH="bde7a71f08aad0f85913bdf1bfac50be">
         <AccessInfos />
         <ChildEntities>
           <Entity type="Watch" subtype="" id="555e6e04-9476-420c-be5c-dc2b6f2910c5" name="Watch" version="0" dateCreated="09/18/2025 19:49:42" trackingId="e7733163-8aae-48c4-ac5a-2f4860c8d606">
@@ -181,7 +181,7 @@
             <AccessInfos />
             <ChildEntities />
           </Entity>
-          <Entity type="DataTraces" subtype="Nex" id="141d6779-8dce-4239-b20b-723edd76d0ef" name="Data Trace Settings" version="0" dateCreated="09/18/2025 19:49:42" dateLastModified="11/27/2026 15:25:43" trackingId="dad721da-b3a6-4246-a27b-ce45e813c382" DN="Data Trace Settings">
+          <Entity type="DataTraces" subtype="Nex" id="141d6779-8dce-4239-b20b-723edd76d0ef" name="Data Trace Settings" version="0" dateCreated="09/18/2025 19:49:42" dateLastModified="12/12/2026 11:37:16" trackingId="dad721da-b3a6-4246-a27b-ce45e813c382" DN="Data Trace Settings">
             <AccessInfos />
             <ChildEntities>
               <Entity type="DataTrace" subtype="Nex" id="5d7d1d49-0100-4bd1-ace0-01d8c6068633" name="DataTrace0" version="0" dateCreated="11/27/2026 14:04:26" dateLastModified="11/27/2026 15:25:43" trackingId="b43b5486-035f-4448-afc3-eab2a905e1ef" DN="DataTrace0">
@@ -217,6 +217,44 @@
                     <ChildEntities />
                   </Entity>
                   <Entity type="MotionMonitorSetting" subtype="" id="db25f76b-7b53-427d-8415-b25443b519f9" name="NexDataTraceVisionData" version="0" dateCreated="11/27/2026 14:04:27" dateLastModified="11/27/2026 14:04:27" trackingId="03f4b50d-8885-43a4-af40-9e6280a725f2">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                </ChildEntities>
+              </Entity>
+              <Entity type="DataTrace" subtype="Nex" id="98617643-2449-43d5-b24d-769af50a862e" name="DataTrace1" version="0" dateCreated="12/12/2026 11:24:52" dateLastModified="12/12/2026 11:37:16" trackingId="b20f58c2-7dfd-4360-837c-abc20d40653f" DN="DataTrace1">
+                <AccessInfos />
+                <ChildEntities>
+                  <Entity type="DataTraceConfig" subtype="Nex" id="2014d6d2-2ac7-4cf4-a8e2-d2cfd901c864" name="Config" version="0" dateCreated="12/12/2026 11:24:52" dateLastModified="12/12/2026 11:37:16" trackingId="8541c8ce-223b-4f42-b32e-75c9cdec37d5" hash="0b44c307219594482d097cd2f27e878f">
+                    <AccessInfos />
+                    <ChildEntities>
+                      <Entity type="NexDataTraceConfig" subtype="" id="3979b1d4-216b-4490-887a-cbb68bc5ea0c" name="Config" version="0" dateCreated="12/12/2026 11:24:52" dateLastModified="12/12/2026 11:37:16" trackingId="402f0fc9-133c-47ef-8896-27235cb05d66" hash="16925b72369ec7b30f081cd7c348e439">
+                        <AccessInfos />
+                        <ChildEntities />
+                      </Entity>
+                    </ChildEntities>
+                  </Entity>
+                  <Entity type="DataTraceSet" subtype="" id="3e4e81ac-77d4-4fce-83e5-5927f60f97cd" name="DataTraceSet" version="0" dateCreated="12/12/2026 11:24:52" dateLastModified="12/12/2026 11:37:16" trackingId="55ad18ff-35e9-4bc5-b852-a15ea2ebd5a5" hash="ce3bcf10f8192ef99bf0f27668e3c4df">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="DataTraceResults" subtype="Internal" id="99c5b1e4-e1b1-489f-add3-f49690a29912" name="DataTraceResults" version="0" dateCreated="12/12/2026 11:24:52" trackingId="291da793-071f-40e8-ae57-96239e5fe05f">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="DataTraceResults" subtype="External" id="21d3815a-2fae-4e12-a68f-b295d89065fc" name="ExternalDataTraceResults" version="0" dateCreated="12/12/2026 11:24:52" trackingId="fabe26a8-b225-44b6-8a34-3e83700ca1b6">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="DataTraceEnvironment" subtype="" id="7768d6e1-8396-440d-8935-f4fecf9b561c" name="DataTraceEnvironment" version="0" dateCreated="12/12/2026 11:24:52" dateLastModified="12/12/2026 11:37:16" trackingId="29e5e152-8527-4ab0-9c33-24249ae6d987" hash="e26c875094a39ecf860486ebce6d970f">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="NexDataTraceVisionData" subtype="" id="654bf200-8029-4656-8522-c32e26894d73" name="NexDataTraceVisionData" version="0" dateCreated="12/12/2026 11:24:52" trackingId="2332317e-76bb-487e-9b47-0eab38dba3e3">
+                    <AccessInfos />
+                    <ChildEntities />
+                  </Entity>
+                  <Entity type="MotionMonitorSetting" subtype="" id="7e488ae8-0dbb-461e-a049-47cfcd4dc884" name="NexDataTraceVisionData" version="0" dateCreated="12/12/2026 11:24:52" dateLastModified="12/12/2026 11:24:52" trackingId="5e9b3351-2a18-4434-8bf3-bb50a978a20f">
                     <AccessInfos />
                     <ChildEntities />
                   </Entity>
@@ -374,7 +412,7 @@
                         <AccessInfos />
                         <ChildEntities />
                       </Entity>
-                      <Entity type="Variables" subtype="Ladder" id="5b13aa37-d8fd-4107-97c2-23f0d34ae37e" name="Variables" version="0" dateCreated="11/19/2026 17:36:54" dateLastModified="12/11/2026 14:26:59" trackingId="1982730a-fceb-4e60-a481-834c3722d78b" hash="b07621878447c6e409beb5f617993acf">
+                      <Entity type="Variables" subtype="Ladder" id="5b13aa37-d8fd-4107-97c2-23f0d34ae37e" name="Variables" version="0" dateCreated="11/19/2026 17:36:54" dateLastModified="12/12/2026 11:37:16" trackingId="1982730a-fceb-4e60-a481-834c3722d78b" hash="e056df6ca73b69d44dc08876c432a568">
                         <AccessInfos />
                         <ChildEntities>
                           <Entity type="SourceHolder" subtype="" id="cf2d86fc-47d8-4904-ab57-6b3115b4f939" name="Source" version="0" dateCreated="11/19/2026 17:36:54" trackingId="2439ae35-cd6d-4d08-8587-826aff5dba17">
@@ -400,7 +438,7 @@
                           </Entity>
                         </ChildEntities>
                       </Entity>
-                      <Entity type="PouBody" subtype="Ladder" id="f24faf29-62aa-4924-b7ec-8a2431ed8c74" name="Communication" version="0" dateCreated="11/23/2026 14:31:30" dateLastModified="12/11/2026 16:15:19" trackingId="064fb01d-2ad9-4960-9b4c-72eb38fc9db5" DN="Communication" hash="5b175d67be4b2717e32d7ea425756657">
+                      <Entity type="PouBody" subtype="Ladder" id="f24faf29-62aa-4924-b7ec-8a2431ed8c74" name="Communication" version="0" dateCreated="11/23/2026 14:31:30" dateLastModified="12/12/2026 11:37:16" trackingId="064fb01d-2ad9-4960-9b4c-72eb38fc9db5" DN="Communication" hash="7ac77aa35cd1356871a9a50d572dc73c">
                         <AccessInfos />
                         <ChildEntities>
                           <Entity type="SourceHolder" subtype="" id="acaffef2-15dd-4a74-9c11-ef11818865a0" name="Source" version="0" dateCreated="11/23/2026 14:31:30" trackingId="4f1dfa9d-2b9b-4e96-8405-9d65190e7434">
@@ -411,11 +449,11 @@
                             <AccessInfos />
                             <ChildEntities />
                           </Entity>
-                          <Entity type="Inline" subtype="StructuredText" id="6c4a8b5c-66b8-43fc-82e8-b36e38513f54" name="9806195d-9798-4461-96f8-d94a918eff67" version="0" dateCreated="12/11/2026 14:16:09" dateLastModified="12/11/2026 16:15:19" trackingId="9806195d-9798-4461-96f8-d94a918eff67">
+                          <Entity type="Inline" subtype="StructuredText" id="6c4a8b5c-66b8-43fc-82e8-b36e38513f54" name="9806195d-9798-4461-96f8-d94a918eff67" version="0" dateCreated="12/11/2026 14:16:09" dateLastModified="12/12/2026 11:37:16" trackingId="9806195d-9798-4461-96f8-d94a918eff67">
                             <AccessInfos />
                             <ChildEntities />
                           </Entity>
-                          <Entity type="Inline" subtype="StructuredText" id="4a1207aa-0cb4-4481-b0ac-d88e0b701623" name="03eed918-e5fb-4810-89f7-203fe119b429" version="0" dateCreated="12/11/2026 14:57:50" dateLastModified="12/11/2026 16:15:19" trackingId="03eed918-e5fb-4810-89f7-203fe119b429">
+                          <Entity type="Inline" subtype="StructuredText" id="4a1207aa-0cb4-4481-b0ac-d88e0b701623" name="03eed918-e5fb-4810-89f7-203fe119b429" version="0" dateCreated="12/11/2026 14:57:50" dateLastModified="12/12/2026 11:37:16" trackingId="03eed918-e5fb-4810-89f7-203fe119b429">
                             <AccessInfos />
                             <ChildEntities />
                           </Entity>

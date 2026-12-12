@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <DataTraceSetModel>
+    <DataTraceSetItemModel>
+      <ModelType>Symbol</ModelType>
+      <Name>Variateur.StateComm</Name>
+      <Id>712250a2-5000-4771-9b8d-45c94e3ea2c4</Id>
+      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/StateComm%3AINT</SymbolId>
+      <NaturalDataType>INT</NaturalDataType>
+      <Comment></Comment>
+      <ColourA>255</ColourA>
+      <ColourR>255</ColourR>
+      <ColourG>255</ColourG>
+      <ColourB>0</ColourB>
+      <Historical>false</Historical>
+      <DataType>System.Int16</DataType>
+      <Id>712250a2-5000-4771-9b8d-45c94e3ea2c4</Id>
+      <Visible>false</Visible>
+      <Offset>0</Offset>
+      <ValueOffset></ValueOffset>
+      <WriteConfirmed>true</WriteConfirmed>
+    </DataTraceSetItemModel>
+    <DataTraceSetItemModel>
+      <ModelType>Symbol</ModelType>
+      <Name>Variateur.Send_Read_Request</Name>
+      <Id>5e50841f-8ab1-4f76-bbbf-bf807458e348</Id>
+      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/Send_Read_Request%3ABOOL</SymbolId>
+      <NaturalDataType>BOOL</NaturalDataType>
+      <Comment></Comment>
+      <ColourA>255</ColourA>
+      <ColourR>0</ColourR>
+      <ColourG>255</ColourG>
+      <ColourB>255</ColourB>
+      <Historical>false</Historical>
+      <DataType>System.Boolean</DataType>
+      <Id>5e50841f-8ab1-4f76-bbbf-bf807458e348</Id>
+      <Visible>true</Visible>
+      <Offset>0</Offset>
+      <ValueOffset>0</ValueOffset>
+      <WriteConfirmed>true</WriteConfirmed>
+    </DataTraceSetItemModel>
+  </DataTraceSetModel>
+</data>

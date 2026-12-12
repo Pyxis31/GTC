@@ -30,6 +30,7 @@ _EN=Variables
 ++D=UDINT	N=RespErrCounter	G=VAR
 ++D=BOOL	N=test	G=VAR
 ++D=BOOL	N=DataReceived	G=VAR
+++D=TON	N=CommInterval	G=VAR
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
 ++D=UINT	N=ConsigneManu_rpm	G=VAR_EXTERNAL
 ++D=UINT	N=ConsigneAuto_rpm	G=VAR_EXTERNAL
