@@ -15,9 +15,9 @@
       <Historical>false</Historical>
       <DataType>System.Int16</DataType>
       <Id>712250a2-5000-4771-9b8d-45c94e3ea2c4</Id>
-      <Visible>false</Visible>
+      <Visible>true</Visible>
       <Offset>0</Offset>
-      <ValueOffset></ValueOffset>
+      <ValueOffset>0</ValueOffset>
       <WriteConfirmed>true</WriteConfirmed>
     </DataTraceSetItemModel>
     <DataTraceSetItemModel>
@@ -37,6 +37,63 @@
       <Visible>true</Visible>
       <Offset>0</Offset>
       <ValueOffset>0</ValueOffset>
+      <WriteConfirmed>true</WriteConfirmed>
+    </DataTraceSetItemModel>
+    <DataTraceSetItemModel>
+      <ModelType>Symbol</ModelType>
+      <Name>Variateur.FB_Client_FnC3.Error</Name>
+      <Id>86dff0a6-3207-439b-9753-811bd3eb588a</Id>
+      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/FB_Client_FnC3/Error%3ABOOL</SymbolId>
+      <NaturalDataType>BOOL</NaturalDataType>
+      <Comment></Comment>
+      <ColourA>255</ColourA>
+      <ColourR>0</ColourR>
+      <ColourG>255</ColourG>
+      <ColourB>0</ColourB>
+      <Historical>false</Historical>
+      <DataType>System.Boolean</DataType>
+      <Id>86dff0a6-3207-439b-9753-811bd3eb588a</Id>
+      <Visible>true</Visible>
+      <Offset>0</Offset>
+      <ValueOffset>-2</ValueOffset>
+      <WriteConfirmed>true</WriteConfirmed>
+    </DataTraceSetItemModel>
+    <DataTraceSetItemModel>
+      <ModelType>Symbol</ModelType>
+      <Name>Variateur.Send_Write_Request</Name>
+      <Id>ec171a02-f043-4203-9acf-d9abdd4f8951</Id>
+      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/Send_Write_Request%3ABOOL</SymbolId>
+      <NaturalDataType>BOOL</NaturalDataType>
+      <Comment></Comment>
+      <ColourA>255</ColourA>
+      <ColourR>255</ColourR>
+      <ColourG>165</ColourG>
+      <ColourB>0</ColourB>
+      <Historical>false</Historical>
+      <DataType>System.Boolean</DataType>
+      <Id>ec171a02-f043-4203-9acf-d9abdd4f8951</Id>
+      <Visible>true</Visible>
+      <Offset>0</Offset>
+      <ValueOffset>-4</ValueOffset>
+      <WriteConfirmed>true</WriteConfirmed>
+    </DataTraceSetItemModel>
+    <DataTraceSetItemModel>
+      <ModelType>Symbol</ModelType>
+      <Name>Variateur.FB_Client_FnD0.Error</Name>
+      <Id>88631cd9-ada5-47c0-8f01-c0746e059659</Id>
+      <SymbolId>entity://nextask.base.69f01a62-e6b8-4a2e-918e-9cb2784eb00e/Variateur/FB_Client_FnD0/Error%3ABOOL</SymbolId>
+      <NaturalDataType>BOOL</NaturalDataType>
+      <Comment></Comment>
+      <ColourA>255</ColourA>
+      <ColourR>255</ColourR>
+      <ColourG>105</ColourG>
+      <ColourB>180</ColourB>
+      <Historical>false</Historical>
+      <DataType>System.Boolean</DataType>
+      <Id>88631cd9-ada5-47c0-8f01-c0746e059659</Id>
+      <Visible>true</Visible>
+      <Offset>0</Offset>
+      <ValueOffset>-6</ValueOffset>
       <WriteConfirmed>true</WriteConfirmed>
     </DataTraceSetItemModel>
   </DataTraceSetModel>

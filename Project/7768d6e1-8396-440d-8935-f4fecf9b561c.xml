@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <data>
   <DataTraceEnvironmentalModel>
-    <CursorPosition>1177.1588234130381</CursorPosition>
-    <StartTime>2026-12-12T11:27:19.111</StartTime>
+    <CursorPosition>1403.9368375177899</CursorPosition>
+    <StartTime>2026-12-23T14:49:32.278</StartTime>
     <IsInAbsoluteTimeMode>false</IsInAbsoluteTimeMode>
     <SeriesAxisSettings>
       <SeriesAxis>
@@ -12,6 +12,21 @@
       </SeriesAxis>
       <SeriesAxis>
         <SeriesId>5e50841f-8ab1-4f76-bbbf-bf807458e348</SeriesId>
+        <AxisMin>0</AxisMin>
+        <AxisMax>0</AxisMax>
+      </SeriesAxis>
+      <SeriesAxis>
+        <SeriesId>86dff0a6-3207-439b-9753-811bd3eb588a</SeriesId>
+        <AxisMin>0</AxisMin>
+        <AxisMax>0</AxisMax>
+      </SeriesAxis>
+      <SeriesAxis>
+        <SeriesId>ec171a02-f043-4203-9acf-d9abdd4f8951</SeriesId>
+        <AxisMin>0</AxisMin>
+        <AxisMax>0</AxisMax>
+      </SeriesAxis>
+      <SeriesAxis>
+        <SeriesId>88631cd9-ada5-47c0-8f01-c0746e059659</SeriesId>
         <AxisMin>0</AxisMin>
         <AxisMax>0</AxisMax>
       </SeriesAxis>
