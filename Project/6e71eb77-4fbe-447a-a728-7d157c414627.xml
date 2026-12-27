@@ -47,3 +47,4 @@ _EN=Variables
 ++D=BOOL	N=Pompe_ON_ByScheduler	G=VAR_GLOBAL
 ++D=USINT	N=Scheduler_StartTime	R=1	G=VAR_GLOBAL
 ++D=USINT	N=Scheduler_StopTime	R=1	G=VAR_GLOBAL
+++D=ARRAY[0..15] OF BOOL	N=Switchs	Ord=6	G=VAR_GLOBAL

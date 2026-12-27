@@ -88,6 +88,10 @@ _EN=Variables
 ++D=STRING[128]	N=RcvTopic_CapPorteFen	G=VAR
 ++D=MyJSON\JSON_sensor_decoding	N=FB_DoorWinSensor	G=VAR
 ++D=BOOL	N=ForceNTP	G=VAR
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_SwitchsCommands	G=VAR
+++D=STRING[1986]	N=Message_switchs	G=VAR
+++D=STRING[128]	N=RcvTopic_SwitchsCommand	G=VAR
+++D=MyJSON\JSON_button_decoding	N=FB_switchs	G=VAR
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
 ++D=DATE_AND_TIME	N=_CurrentTime	Const=1	G=VAR_EXTERNAL
 ++D=ARRAY[0..49] OF WORD	N=W	G=VAR_EXTERNAL
@@ -120,3 +124,4 @@ _EN=Variables
 ++D=BOOL	N=CapFenChambre	G=VAR_EXTERNAL
 ++D=BOOL	N=CapFenChambreAmis	G=VAR_EXTERNAL
 ++D=BOOL	N=CapPorteFen	G=VAR_EXTERNAL
+++D=ARRAY[0..15] OF BOOL	N=Switchs	G=VAR_EXTERNAL
