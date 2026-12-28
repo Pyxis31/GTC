@@ -92,6 +92,7 @@ _EN=Variables
 ++D=STRING[1986]	N=Message_switchs	G=VAR
 ++D=STRING[128]	N=RcvTopic_SwitchsCommand	G=VAR
 ++D=MyJSON\JSON_button_decoding	N=FB_switchs	G=VAR
+++D=BOOL	N=InverterStatus	G=VAR
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
 ++D=DATE_AND_TIME	N=_CurrentTime	Const=1	G=VAR_EXTERNAL
 ++D=ARRAY[0..49] OF WORD	N=W	G=VAR_EXTERNAL
@@ -125,3 +126,4 @@ _EN=Variables
 ++D=BOOL	N=CapFenChambreAmis	G=VAR_EXTERNAL
 ++D=BOOL	N=CapPorteFen	G=VAR_EXTERNAL
 ++D=ARRAY[0..15] OF BOOL	N=Switchs	G=VAR_EXTERNAL
+++D=USINT	N=InvOperation	G=VAR_EXTERNAL
