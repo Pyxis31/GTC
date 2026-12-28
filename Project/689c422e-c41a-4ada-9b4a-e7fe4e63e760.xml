@@ -94,6 +94,15 @@ _EN=Variables
 ++D=MyJSON\JSON_button_decoding	N=FB_switchs	G=VAR
 ++D=BOOL	N=InverterStatus	G=VAR
 ++D=BOOL	N=test	Ord=1	G=VAR	AOE=1
+++D=STRING[128]	N=RcvTopic_PumpHours	Ord=2	G=VAR	AOE=1
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpHours	Ord=3	G=VAR	AOE=1
+++D=STRING[1986]	N=Message_PumpHours	Ord=4	G=VAR	AOE=1
+++D=STRING[1986]	N=Message_PumpOnHour	Ord=5	G=VAR	AOE=1
+++D=STRING[128]	N=RcvTopic_PumpOnHour	Ord=6	G=VAR	AOE=1
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpOnHour	Ord=7	G=VAR	AOE=1
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpOffHour	Ord=8	G=VAR	AOE=1
+++D=STRING[1986]	N=Message_PumpOffHour	Ord=9	G=VAR	AOE=1
+++D=STRING[128]	N=RcvTopic_PumpOffHour	Ord=10	G=VAR	AOE=1
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
 ++D=DATE_AND_TIME	N=_CurrentTime	Const=1	G=VAR_EXTERNAL
 ++D=ARRAY[0..49] OF WORD	N=W	G=VAR_EXTERNAL
@@ -128,3 +137,5 @@ _EN=Variables
 ++D=BOOL	N=CapPorteFen	G=VAR_EXTERNAL
 ++D=ARRAY[0..15] OF BOOL	N=Switchs	G=VAR_EXTERNAL
 ++D=USINT	N=InvOperation	G=VAR_EXTERNAL
+++D=USINT	N=Scheduler_StartTime	Ord=11	G=VAR_EXTERNAL	AOE=1
+++D=USINT	N=Scheduler_StopTime	Ord=12	G=VAR_EXTERNAL	AOE=1
