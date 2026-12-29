@@ -103,6 +103,12 @@ _EN=Variables
 ++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpOffHour	Ord=8	G=VAR	AOE=1
 ++D=STRING[1986]	N=Message_PumpOffHour	Ord=9	G=VAR	AOE=1
 ++D=STRING[128]	N=RcvTopic_PumpOffHour	Ord=10	G=VAR	AOE=1
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_FiltrationSchedule	Ord=13	G=VAR	AOE=1
+++D=STRING[1986]	N=Message_FiltrationSchedule	Ord=14	G=VAR	AOE=1
+++D=STRING[128]	N=RcvTopic_FiltrationSchedule	Ord=15	G=VAR	AOE=1
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpSpeeds	Ord=16	G=VAR	AOE=1
+++D=STRING[1986]	N=Message_PumpSpeeds	Ord=17	G=VAR	AOE=1
+++D=STRING[128]	N=RcvTopic_PumpSpeeds	Ord=18	G=VAR	AOE=1
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
 ++D=DATE_AND_TIME	N=_CurrentTime	Const=1	G=VAR_EXTERNAL
 ++D=ARRAY[0..49] OF WORD	N=W	G=VAR_EXTERNAL
