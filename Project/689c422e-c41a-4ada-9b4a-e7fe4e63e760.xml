@@ -93,25 +93,29 @@ _EN=Variables
 ++D=STRING[128]	N=RcvTopic_SwitchsCommand	G=VAR
 ++D=MyJSON\JSON_button_decoding	N=FB_switchs	G=VAR
 ++D=BOOL	N=InverterStatus	G=VAR
-++D=BOOL	N=test	Ord=1	G=VAR	AOE=1
-++D=STRING[128]	N=RcvTopic_PumpHours	Ord=2	G=VAR	AOE=1
-++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpHours	Ord=3	G=VAR	AOE=1
-++D=STRING[1986]	N=Message_PumpHours	Ord=4	G=VAR	AOE=1
-++D=STRING[1986]	N=Message_PumpOnHour	Ord=5	G=VAR	AOE=1
-++D=STRING[128]	N=RcvTopic_PumpOnHour	Ord=6	G=VAR	AOE=1
-++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpOnHour	Ord=7	G=VAR	AOE=1
-++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpOffHour	Ord=8	G=VAR	AOE=1
-++D=STRING[1986]	N=Message_PumpOffHour	Ord=9	G=VAR	AOE=1
-++D=STRING[128]	N=RcvTopic_PumpOffHour	Ord=10	G=VAR	AOE=1
-++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_FiltrationSchedule	Ord=13	G=VAR	AOE=1
-++D=STRING[1986]	N=Message_FiltrationSchedule	Ord=14	G=VAR	AOE=1
-++D=STRING[128]	N=RcvTopic_FiltrationSchedule	Ord=15	G=VAR	AOE=1
-++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpSpeeds	Ord=16	G=VAR	AOE=1
-++D=STRING[1986]	N=Message_PumpSpeeds	Ord=17	G=VAR	AOE=1
-++D=STRING[128]	N=RcvTopic_PumpSpeeds	Ord=18	G=VAR	AOE=1
-++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_Settings	Ord=19	G=VAR	AOE=1
-++D=STRING[1986]	N=Message_Settings	Ord=20	G=VAR	AOE=1
-++D=STRING[128]	N=RcvTopic_Settings	Ord=21	G=VAR	AOE=1
+++D=BOOL	N=test	G=VAR
+++D=STRING[128]	N=RcvTopic_PumpHours	G=VAR
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpHours	G=VAR
+++D=STRING[1986]	N=Message_PumpHours	G=VAR
+++D=STRING[1986]	N=Message_PumpOnHour	G=VAR
+++D=STRING[128]	N=RcvTopic_PumpOnHour	G=VAR
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpOnHour	G=VAR
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpOffHour	G=VAR
+++D=STRING[1986]	N=Message_PumpOffHour	G=VAR
+++D=STRING[128]	N=RcvTopic_PumpOffHour	G=VAR
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_FiltrationSchedule	G=VAR
+++D=STRING[1986]	N=Message_FiltrationSchedule	G=VAR
+++D=STRING[128]	N=RcvTopic_FiltrationSchedule	G=VAR
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_PumpSpeeds	G=VAR
+++D=STRING[1986]	N=Message_PumpSpeeds	G=VAR
+++D=STRING[128]	N=RcvTopic_PumpSpeeds	G=VAR
+++D=MQTT\MQTTSubscribe	N=FB_MQTTSub_Settings	G=VAR
+++D=STRING[1986]	N=Message_Settings	G=VAR
+++D=STRING[128]	N=RcvTopic_Settings	G=VAR
+++D=JSON\JSONtoSTRUCT	N=FB_JSONtoSTRUCT_Settings	G=VAR
+++D=STRING[1986]	N=strOut_Settings	G=VAR
+++D=USINT	N=Scheduler_StartTime	G=VAR
+++D=USINT	N=Scheduler_StopTime	G=VAR
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
 ++D=DATE_AND_TIME	N=_CurrentTime	Const=1	G=VAR_EXTERNAL
 ++D=ARRAY[0..49] OF WORD	N=W	G=VAR_EXTERNAL
@@ -146,5 +150,4 @@ _EN=Variables
 ++D=BOOL	N=CapPorteFen	G=VAR_EXTERNAL
 ++D=ARRAY[0..15] OF BOOL	N=Switchs	G=VAR_EXTERNAL
 ++D=USINT	N=InvOperation	G=VAR_EXTERNAL
-++D=USINT	N=Scheduler_StartTime	Ord=11	G=VAR_EXTERNAL	AOE=1
-++D=USINT	N=Scheduler_StopTime	Ord=12	G=VAR_EXTERNAL	AOE=1
+++D=MyJSON\sFiltration	N=OutStruct_Settings	G=VAR_EXTERNAL

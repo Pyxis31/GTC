@@ -32,9 +32,11 @@ _EN=Variables
 ++D=BOOL	N=DataReceived	G=VAR
 ++D=TON	N=CommInterval	G=VAR
 ++D=BOOL	N=Enable_FB_Client	G=VAR
+++D=UINT	N=PumpSpeedManu	IV=2000	G=VAR
+++D=UINT	N=PumpSpeedAuto	IV=2000	G=VAR
+++D=USINT	N=PumpStartHour	R=1	G=VAR
+++D=USINT	N=PumpStopHour	R=1	G=VAR
 +GN=VAR_EXTERNAL	GA=External	GVT=ExternalGroup
-++D=UINT	N=ConsigneManu_rpm	G=VAR_EXTERNAL
-++D=UINT	N=ConsigneAuto_rpm	G=VAR_EXTERNAL
 ++D=BOOL	N=Pompe_ON	G=VAR_EXTERNAL
 ++D=BOOL	N=Pompe_MANU	G=VAR_EXTERNAL
 ++D=UINT	N=InvErrorCode	G=VAR_EXTERNAL
@@ -42,6 +44,5 @@ _EN=Variables
 ++D=UINT	N=InvRunningSpeed	G=VAR_EXTERNAL
 ++D=BOOL	N=Pompe_ON_ByScheduler	G=VAR_EXTERNAL
 ++D=DATE_AND_TIME	N=_CurrentTime	Const=1	G=VAR_EXTERNAL
-++D=USINT	N=Scheduler_StartTime	G=VAR_EXTERNAL
-++D=USINT	N=Scheduler_StopTime	G=VAR_EXTERNAL
 ++D=ARRAY[0..15] OF BOOL	N=Switchs	G=VAR_EXTERNAL
+++D=MyJSON\sFiltration	N=OutStruct_Settings	G=VAR_EXTERNAL
