@@ -151,3 +151,4 @@ _EN=Variables
 ++D=ARRAY[0..15] OF BOOL	N=Switchs	G=VAR_EXTERNAL
 ++D=USINT	N=InvOperation	G=VAR_EXTERNAL
 ++D=MyJSON\sFiltration	N=OutStruct_Settings	G=VAR_EXTERNAL
+++D=UINT	N=InvRunningSpeed	Ord=1	G=VAR_EXTERNAL	AOE=1
